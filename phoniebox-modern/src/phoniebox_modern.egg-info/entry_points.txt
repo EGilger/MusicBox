@@ -1,0 +1,2 @@
+[console_scripts]
+phoniebox = phoniebox.cli:main

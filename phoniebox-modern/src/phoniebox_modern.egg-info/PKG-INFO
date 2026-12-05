@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: phoniebox-modern
+Version: 0.1.0
+Summary: Phoniebox Modern - an RFID jukebox that installs on current Raspberry Pi OS (Bookworm/Trixie)
+Author: Phoniebox Modern contributors
+License: MIT
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: POSIX :: Linux
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn[standard]>=0.27
+Requires-Dist: python-mpd2>=3.0
+Requires-Dist: PyYAML>=6.0
+Requires-Dist: python-multipart>=0.0.9
+Provides-Extra: hardware
+Requires-Dist: spidev>=3.6; extra == "hardware"
+Requires-Dist: gpiozero>=2.0; extra == "hardware"
+Requires-Dist: lgpio>=0.2; extra == "hardware"
+Requires-Dist: evdev>=1.6; extra == "hardware"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0; extra == "dev"
+Requires-Dist: httpx>=0.27; extra == "dev"
+Dynamic: license-file
