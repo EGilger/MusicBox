@@ -252,7 +252,7 @@ run_checks() {
 # --------------------------------------------------------------------------
 APT_PACKAGES="mpd mpc alsa-utils avahi-daemon libnss-mdns samba samba-common-bin
     python3-venv python3-dev build-essential libffi-dev git curl rfkill
-    libgpiod2 gpiod swig liblgpio-dev liblgpio1"
+    libgpiod3 gpiod swig liblgpio-dev liblgpio1"
 
 # Packages that may not exist on every release: try them, do not fail on them.
 APT_OPTIONAL="bluez bluez-tools pulseaudio-utils"
